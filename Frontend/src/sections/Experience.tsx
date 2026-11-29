@@ -34,11 +34,7 @@ const experiences = [
         description:
           "Made TimescaleDB queries for time-based data 80% faster.",
       },
-      {
-        title: "Faster vessel data",
-        description:
-          "Cut the time to show vessel tracking data in Vue.js from 15 minutes to about 30 seconds.",
-      },
+
       {
         title: "Data and map workflows",
         description:
