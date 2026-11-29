@@ -7,6 +7,7 @@ import fitnessAcademyPreview from "../assets/projects/fitness-academy.png";
 import latLensPreview from "../assets/projects/latlens.png";
 import paytmUxPreview from "../assets/projects/paytm-ux.png";
 import foodBrandPreview from "../assets/projects/food-brand.png";
+import northStarPreview from "../assets/projects/North-Star.png";
 
 const projects = [
   {
@@ -97,9 +98,33 @@ const projects = [
       "Geospatial",
     ],
   },
+  {
+    number: "05",
+    type: "development",
+    links: [
+      {
+        label: "View on GitHub",
+        url: "https://github.com/anu30singh/North-Star",
+      },
+    ],
+    image: northStarPreview,
+    imageAlt: "NorthStar observability dashboard preview",
+    category: "OBSERVABILITY · FULL-STACK PROJECT",
+    title: "NorthStar",
+    subtitle: "Find the signal in the noise",
+    description:
+      "An investigation-focused observability prototype that ingests OpenTelemetry traces, analyzes service performance, and surfaces incidents with trace evidence.",
+    technologies: [
+      "Node.js",
+      "TypeScript",
+      "OpenTelemetry",
+      "DuckDB",
+      "React",
+    ],
+  },
 
 {
-  number: "05",
+  number: "06",
   type: "design",
   links: [  {
         label: "View on Behance",
@@ -121,7 +146,7 @@ const projects = [
   ],
 },
 {
-  number: "06",
+  number: "07",
   type: "design",
   links: [  {
         label: "View on Figma",
@@ -269,7 +294,7 @@ export default function Projects() {
                             <div className="mt-7 border-t border-[var(--border)] pt-4">
                               <div className="flex flex-wrap items-center justify-between gap-3">
                                 <span className="font-mono text-xs text-[var(--text-secondary)]">
-                                  PROJECT {project.number} OF 06
+                                  PROJECT {project.number} OF 07
                                 </span>
                                 {project.links.map((link) => (
                                   <a
