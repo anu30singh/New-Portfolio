@@ -34,72 +34,8 @@ const projects = [
       "Node.js",
     ],
   },
-  {
+   {
     number: "02",
-    type: "development",
-    links: [  {
-        label: "View on GitHub",
-        url: "https://github.com/anu30singh/NDVIxplorer_X",
-      },],
-    image: ndviExplorerPreview,
-    imageAlt: "NDVI Explorer satellite vegetation analysis preview",
-    category: "GEOSPATIAL · DATA ANALYSIS",
-    title: "NDVIExplorer",
-    subtitle: "See plant health in satellite images",
-    description:
-      "Upload a GeoTIFF to measure vegetation with NDVI. The app shows the results on a map with clear statistics—no GIS experience needed.",
-    technologies: [
-      "Streamlit",
-      "Python",
-      "GIS",
-      "Satellite Imagery",
-      "NDVI",
-    ],
-  },
-  {
-    number: "03",
-    type: "development",
-    links: [  {
-        label: "View on GitHub",
-        url: "https://github.com/anu30singh/Mukta-Dance-Fitness-Academy-",
-      },],
-    image: fitnessAcademyPreview,
-    imageAlt: "Dance academy website preview",
-    category: "WEB DEVELOPMENT · CLIENT PROJECT",
-    title: "Fitness Academy",
-    subtitle: "A website for a dance academy",
-    description:
-      "A mobile-friendly site that helps people learn about classes and contact the academy through WhatsApp.",
-    technologies: [
-      "React.js",
-      "Tailwind CSS",
-      "WhatsApp Business API",
-      "Responsive Design",
-    ],
-  },
-  {
-    number: "04",
-    type: "development",
-    links: [  {
-        label: "View on GitHub",
-        url: "https://github.com/anu30singh/LatLens",
-      },],
-    image: latLensPreview,
-    imageAlt: "LatLens coordinate conversion browser extension preview",
-    category: "GEOSPATIAL · BROWSER EXTENSION",
-    title: "LatLens",
-    subtitle: "A handy tool for map coordinates",
-    description:
-      "Convert coordinates between decimal degrees and degrees, minutes, and seconds. Preview locations on a map and keep your settings saved.",
-    technologies: [
-      "React.js",
-      "Tailwind CSS",
-      "Chrome Storage API",
-      "Geospatial",
-    ],
-  },
-  {
-    number: "05",
     type: "development",
     links: [
       {
@@ -122,6 +58,71 @@ const projects = [
       "React",
     ],
   },
+  {
+    number: "03",
+    type: "development",
+    links: [  {
+        label: "View on GitHub",
+        url: "https://github.com/anu30singh/NDVIxplorer_X",
+      },],
+    image: ndviExplorerPreview,
+    imageAlt: "NDVI Explorer satellite vegetation analysis preview",
+    category: "GEOSPATIAL · DATA ANALYSIS",
+    title: "NDVIExplorer",
+    subtitle: "See plant health in satellite images",
+    description:
+      "Upload a GeoTIFF to measure vegetation with NDVI. The app shows the results on a map with clear statistics—no GIS experience needed.",
+    technologies: [
+      "Streamlit",
+      "Python",
+      "GIS",
+      "Satellite Imagery",
+      "NDVI",
+    ],
+  },
+  {
+    number: "04",
+    type: "development",
+    links: [  {
+        label: "View on GitHub",
+        url: "https://github.com/anu30singh/Mukta-Dance-Fitness-Academy-",
+      },],
+    image: fitnessAcademyPreview,
+    imageAlt: "Dance academy website preview",
+    category: "WEB DEVELOPMENT · CLIENT PROJECT",
+    title: "Fitness Academy",
+    subtitle: "A website for a dance academy",
+    description:
+      "A mobile-friendly site that helps people learn about classes and contact the academy through WhatsApp.",
+    technologies: [
+      "React.js",
+      "Tailwind CSS",
+      "WhatsApp Business API",
+      "Responsive Design",
+    ],
+  },
+  {
+    number: "05",
+    type: "development",
+    links: [  {
+        label: "View on GitHub",
+        url: "https://github.com/anu30singh/LatLens",
+      },],
+    image: latLensPreview,
+    imageAlt: "LatLens coordinate conversion browser extension preview",
+    category: "GEOSPATIAL · BROWSER EXTENSION",
+    title: "LatLens",
+    subtitle: "A handy tool for map coordinates",
+    description:
+      "Convert coordinates between decimal degrees and degrees, minutes, and seconds. Preview locations on a map and keep your settings saved.",
+    technologies: [
+      "React.js",
+      "Tailwind CSS",
+      "Chrome Storage API",
+      "Geospatial",
+    ],
+  },
+ 
 
 {
   number: "06",
