@@ -12,7 +12,7 @@ const experiences = [
     period: "May 2025 — Present",
     type: "FULL-TIME",
     summary:
-      "I build and improve software for a maritime data platform, working across data, maps, and production systems.",
+      "I build and improve software for a maritime platform, working across data, maps, and production systems.",
     highlights: [
       {
         title: "Large-scale heatmaps",
@@ -65,33 +65,37 @@ const experiences = [
     number: "02",
     role: "Software Development Engineer Intern",
     company: "Dfy Graviti Technologies Pvt. Ltd.",
-    period: "October 2024 — April 2025",
+    period: "Oct 2024 – Apr 2025",
     type: "INTERNSHIP",
     summary:
-      "My first engineering role: building interfaces with a team and helping ship updates.",
+      "Built geospatial visualization features and data ingestion workflows for imagery and time-series analysis.",
     highlights: [
       {
-        title: "Frontend development",
+        title: "Multi-image visualization",
         description:
-          "Built reusable UI components using Vue.js and Tailwind CSS.",
+          "Extended Mapbox-based imagery visualization from single-image to multi-image support, engineering concurrent raster overlays with Martin TileJSON services.",
       },
       {
-        title: "Releases",
+        title: "Geospatial data pipelines",
         description:
-          "Deployed Docker images in offline Linux environments and shared release files through AWS S3.",
+          "Built real-time geospatial visualization modules and data ingestion pipelines, supporting KML, KMZ, Shapefile, GeoJSON, and CSV formats.",
       },
       {
-        title: "Teamwork",
+        title: "Time-series visualization",
         description:
-          "Worked with the Bangalore team to deliver features for clients.",
+          "Implemented time-series visualization with custom date-range selection, including UTC normalization, range validation, and adaptive time-bucket aggregation using Vue.js and Pinia.",
       },
     ],
     technologies: [
       "Vue.js",
-      "Tailwind CSS",
-      "JavaScript",
-      "AWS S3",
-      "Git",
+      "Pinia",
+      "Mapbox",
+      "Martin TileJSON",
+      "GeoJSON",
+      "KML",
+      "KMZ",
+      "Shapefile",
+      "CSV",
     ],
   },
 

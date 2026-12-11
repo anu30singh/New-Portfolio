@@ -47,7 +47,7 @@ function Hero() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-0 overflow-hidden"
+        className="pointer-events-none absolute inset-0 z-0 hidden overflow-hidden lg:block"
       >
         <svg
           className="absolute inset-0 h-full w-full"
@@ -156,7 +156,7 @@ function Hero() {
 
           <Reveal delay={0.2}>
             <div className="relative mx-auto aspect-[1.14/1] w-full max-w-[680px]">
-              <div className="absolute inset-0">
+            <div className="pointer-events-none absolute inset-0">
                 <SystemGraph3D compact />
               </div>
 
