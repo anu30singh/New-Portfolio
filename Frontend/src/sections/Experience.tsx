@@ -15,35 +15,34 @@ const experiences = [
       "I build and improve software for a maritime platform, working across data, maps, and production systems.",
     highlights: [
       {
-        title: "Large-scale heatmaps",
+        title: "Geospatial heatmaps",
         description:
-          "Built heatmap visualizations for datasets with 10 million points.",
+          "Implemented native Mapbox GL heatmaps with GeoJSON for 10M+ geospatial points, using client-side spatial densification and weighted aggregation for efficient zoom-based rendering.",
       },
       {
-        title: "Parallel data processing",
+        title: "Distributed file processing",
         description:
-          "Established distributed computing for parallel processing, reducing processing time by 80%.",
+          "Optimized Apache Airflow and Celery task processing to resolve concurrency bottlenecks and PostgreSQL connection exhaustion, increasing throughput 8.3× from 120 to 1,000 files per day.",
       },
       {
-        title: "Data platform migration",
+        title: "Real-time rendering",
         description:
-          "Contributed to a data platform migration involving ClickHouse, TimescaleDB, and MinIO.",
+          "Optimized the rendering pipeline to visualize millions of dynamic data points in real time, reducing processing time from 15 minutes to 30 seconds (30× faster).",
       },
       {
-        title: "Faster database queries",
+        title: "Containerized deployments",
         description:
-          "Made TimescaleDB queries for time-based data 80% faster.",
-      },
-
-      {
-        title: "Data and map workflows",
-        description:
-          "Maintained Airflow jobs and built import tools for KML, KMZ, Shapefile, and CSV data.",
+          "Deployed containerized applications on Ubuntu VPS environments with Docker, configuring application hosting and Nginx reverse proxies.",
       },
       {
-        title: "Production systems",
+        title: "Platform modernization",
         description:
-          "Handled on-premises deployments, troubleshot production issues, and contributed to plans to move an application to FastAPI and React.",
+          "Designed a modernized platform architecture for migration using FastAPI and React, bridging legacy system constraints with new service boundaries.",
+      },
+      {
+        title: "Database and cloud migration",
+        description:
+          "Migrated on-premises PostgreSQL workloads to TimescaleDB and cloud infrastructure; troubleshot replication lag and transferred TimescaleDB, ClickHouse, and MinIO data offline.",
       },
     ],
     technologies: [
@@ -57,7 +56,9 @@ const experiences = [
       "MinIO",
       "Python",
       "Airflow",
+      "Celery",
       "Docker",
+      "Nginx",
       "Linux",
     ],
   },
